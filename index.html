@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>interactive elements</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Form & Features</h1>
+
+  <form id="signup-form" novalidate>
+    <label>Name <input id="name" type="text"></label>
+    <label>Email <input id="email" type="text"></label>
+    <label>Bio <textarea id="bio" maxlength="100"></textarea></label>
+    <div id="bio-count">100</div>
+    <label><input id="tos" type="checkbox"> Accept terms</label>
+    <div id="form-errors"></div>
+    <button type="submit">Submit</button>
+  </form>
+
+  <h2>Preview</h2>
+  <div id="preview"></div>
+
+  <h2>Interests</h2>
+  <input id="interest-input" placeholder="Type + Enter">
+  <ul id="interests"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
